@@ -1,2 +1,1 @@
-Opisanie
-Opisanie na C++
+Sozdanie novogo file v vetke
