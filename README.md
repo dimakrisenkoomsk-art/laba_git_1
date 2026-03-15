@@ -1,1 +1,2 @@
 Opisanie
+Opisanie na C++
